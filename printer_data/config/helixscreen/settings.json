@@ -19,7 +19,7 @@
     "gpu_blur_blocked": false,
     "screensaver_type": "fireflies",
     "sleep_sec": 0,
-    "theme": "yami"
+    "theme": "onedark"
   },
   "gcode_viewer": {
     "tube_sides": 4
