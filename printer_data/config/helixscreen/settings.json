@@ -63,7 +63,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"ldo (1).gcode\",\"job_id\":\"000001\",\"object_height\":1.05,\"start_time\":1796252308.789292}",
+        "last_occupied": "{\"filename\":\"ldo (1).gcode\",\"job_id\":\"000002\",\"object_height\":1.05,\"start_time\":1796252648.587521}",
         "outlines": "{\"filename\":\"ldo (1).gcode\",\"objects\":[[[141.5,65.9],[141.5,113.4],[190.6,113.4],[190.6,65.9]],[[141.8,131.3],[141.8,178.7],[191.0,178.7],[191.0,131.3]]]}"
       },
       "default_macros": {
@@ -117,7 +117,7 @@
             "temperature_sensor mcu_temp",
             "temperature_sensor rasberry_pi"
           ],
-          "timestamp": "2026-12-02T23:03:10Z"
+          "timestamp": "2026-12-02T23:04:54Z"
         },
         "optional": []
       },
