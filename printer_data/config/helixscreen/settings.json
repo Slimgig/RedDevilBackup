@@ -300,7 +300,7 @@
                   "enabled": true,
                   "id": "clock",
                   "row": 2,
-                  "rowspan": 3
+                  "rowspan": 2
                 },
                 {
                   "col": -1,
