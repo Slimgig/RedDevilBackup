@@ -293,6 +293,14 @@
                   "id": "bed_temperature",
                   "row": 0,
                   "rowspan": 2
+                },
+                {
+                  "col": 4,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "exclude_map",
+                  "row": 3,
+                  "rowspan": 2
                 }
               ]
             }
