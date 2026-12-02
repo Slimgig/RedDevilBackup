@@ -301,6 +301,14 @@
                   "id": "exclude_map",
                   "row": -1,
                   "rowspan": 2
+                },
+                {
+                  "col": 4,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "z_offset",
+                  "row": 3,
+                  "rowspan": 2
                 }
               ]
             }
