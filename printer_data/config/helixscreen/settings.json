@@ -246,8 +246,8 @@
                   },
                   "enabled": true,
                   "id": "print_status",
-                  "row": 5,
-                  "rowspan": 3
+                  "row": 3,
+                  "rowspan": 5
                 },
                 {
                   "col": 0,
