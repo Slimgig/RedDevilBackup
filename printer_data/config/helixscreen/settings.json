@@ -292,6 +292,8 @@
         "hotend": "extruder"
       },
       "type": "Voron Switchwire",
+      "type_mismatch_shown_for": "Voron Switchwire",
+      "type_mismatch_shown_for_detected": "PrusaWire",
       "wizard_completed": true
     },
     "show_printer_switcher": false
