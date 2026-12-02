@@ -27,7 +27,7 @@
     "gpu_blur_blocked": false,
     "screensaver_type": "fireflies",
     "sleep_sec": 0,
-    "theme": "nord"
+    "theme": "gruvbox"
   },
   "gcode_viewer": {
     "tube_sides": 4
