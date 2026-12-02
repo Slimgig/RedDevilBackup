@@ -220,7 +220,7 @@
                   "enabled": true,
                   "id": "temperature",
                   "row": 0,
-                  "rowspan": 3
+                  "rowspan": 2
                 },
                 {
                   "col": 8,
