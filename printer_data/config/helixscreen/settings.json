@@ -1,7 +1,7 @@
 {
   "active_printer_id": "default",
   "appearance": {
-    "show_widget_labels": false
+    "show_widget_labels": true
   },
   "brightness": 100,
   "config_version": 35,
