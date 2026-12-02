@@ -295,11 +295,11 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 4,
+                  "col": -1,
                   "colspan": 2,
-                  "enabled": true,
+                  "enabled": false,
                   "id": "exclude_map",
-                  "row": 3,
+                  "row": -1,
                   "rowspan": 2
                 }
               ]
